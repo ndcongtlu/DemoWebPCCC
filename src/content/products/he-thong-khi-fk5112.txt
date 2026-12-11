@@ -1,0 +1,17 @@
+# Hệ Thống Chữa Cháy Khí Sạch FK-5-1-12
+
+FK-5-1-12 là thế hệ chất chữa cháy khí sạch tiên tiến nhất hiện nay với hệ số an toàn cho con người cực cao và hoàn toàn thân thiện môi trường, đáp ứng các tiêu chuẩn công trình xanh LEED và trung tâm dữ liệu Tier III/IV.
+
+## Điểm Khác Biệt Của FK-5-1-12
+
+- Chỉ số suy giảm tầng Ozone (ODP) = 0, chỉ số nóng lên toàn cầu (GWP) = 1 và thời gian tồn tại trong khí quyển chỉ 5 ngày.
+- Biên độ an toàn cao hơn gấp nhiều lần so với khí chữa cháy truyền thống (nồng độ thiết kế chỉ khoảng 4.5% – 5.5% so với ngưỡng an toàn NOAEL 10%).
+- Dập cháy nhanh trong 10 giây, bay hơi hoàn toàn ở nhiệt độ phòng, bảo vệ tuyệt đối bo mạch server và thiết bị viễn thông.
+
+[THÔNG SỐ]
+Chất chữa cháy: FK-5-1-12 tinh khiết ≥ 99.5%
+Áp suất làm việc: 25 bar / 42 bar
+Nồng độ thiết kế (Đám cháy loại A/C): 4.5% – 5.8%
+Chỉ số môi trường: ODP = 0 | GWP = 1
+Tiêu chuẩn áp dụng: NFPA 2001, ISO 14520, TCVN 7161-5
+Chứng nhận: UL / FM / Kiểm định C07

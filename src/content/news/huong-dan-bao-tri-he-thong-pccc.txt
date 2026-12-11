@@ -1,0 +1,18 @@
+# Quy Trình Kiểm Tra & Bảo Trì Hệ Thống PCCC Định Kỳ Theo TCVN 3890:2023
+
+Theo quy định tại TCVN 3890:2023, mọi hệ thống PCCC sau khi đưa vào sử dụng phải được kiểm tra thường xuyên và bảo dưỡng định kỳ nhằm đảm bảo luôn hoạt động tin cậy 100% khi xảy ra tình huống khẩn cấp.
+
+## 1. Hạng Mục Kiểm Tra Hàng Tháng (Đội PCCC Cơ Sở)
+
+- Quan sát đèn hiển thị nguồn và lỗi (Fault) trên tủ trung tâm báo cháy.
+- Kiểm tra kim đồng hồ áp suất trên toàn bộ bình chữa cháy bột ABC (kim phải nằm ở vạch xanh).
+- Kiểm tra niêm phong, tình trạng cuộn vòi, lăng phun bên trong các tủ chữa cháy vách tường và đảm bảo không có vật cản phía trước.
+- Bật thử nút Test trên đèn Exit và đèn chiếu sáng sự cố.
+
+## 2. Hạng Mục Bảo Dưỡng Định Kỳ Hàng Quý / 6 Tháng (Đơn Vị Chuyên Môn)
+
+- Vệ sinh toàn bộ đầu báo khói, đầu báo nhiệt, thử tạo khói thực tế và đo kiểm dung lượng ắc quy dự phòng.
+- Khởi động chạy thử máy bơm điện, bơm Diesel và bơm bù áp ở cả chế độ bằng tay (Manual) và tự động (Auto) bằng cách xả van thử áp.
+- Xả cặn cuối tuyến ống Sprinkler, tra dầu mỡ trục van cổng và kiểm tra tín hiệu liên động quạt hút khói, thang máy.
+
+> An Phát PCCC cung cấp gói bảo trì trọn gói định kỳ kèm biên bản kiểm tra 32 hạng mục hợp lệ cho mọi đợt thanh tra PCCC.

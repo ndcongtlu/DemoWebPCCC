@@ -1,0 +1,17 @@
+# Hệ Thống PCCC Tổng Thể Nhà Máy Linh Kiện Điện Tử KCN Yên Phong
+
+Dự án tổ hợp nhà máy sản xuất linh kiện điện tử công nghệ cao diện tích 42.000 m² tại Khu công nghiệp Yên Phong, Bắc Ninh đòi hỏi tiêu chuẩn an toàn cháy nổ cực kỳ khắt khe theo cả quy chuẩn Việt Nam (QCVN 06) và tiêu chuẩn bảo hiểm quốc tế FM Global.
+
+## Phạm Vi Triển Khai Của An Phát PCCC
+
+- Tư vấn thiết kế, tính toán thủy lực và hoàn thiện Giấy chứng nhận thẩm duyệt thiết kế PCCC trong vòng 20 ngày.
+- Cung cấp và lắp đặt hệ thống báo cháy địa chỉ địa chỉ thông minh chuẩn EN54 với hơn 1.450 đầu báo khói quang, đầu báo tia chiếu Beam và mô-đun giám sát.
+- Thi công hệ thống chữa cháy tự động Sprinkler lưu lượng lớn (ESFR) cho khu kho nguyên vật liệu cao 12m và hệ thống chữa cháy khí sạch HFC-227ea cho phòng sạch & phòng Server.
+- Lắp đặt cụm trạm bơm chữa cháy Điện – Diesel đồng bộ công suất 90kW kèm bể nước ngầm 900 m³.
+
+[THÔNG SỐ]
+Chủ đầu tư: Doanh nghiệp Sản xuất Điện tử FDI (Dự án mẫu)
+Địa điểm: KCN Yên Phong, Tỉnh Bắc Ninh
+Quy mô diện tích: 42.000 m² (03 nhà xưởng + 01 nhà điều hành)
+Tiến độ hoàn thành: 05 tháng (vượt tiến độ 12 ngày)
+Kết quả: Nghiệm thu đạt 100% ngay lần kiểm tra đầu tiên của Cảnh sát PCCC

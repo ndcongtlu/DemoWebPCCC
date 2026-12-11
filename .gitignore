@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+npm-debug.log*
+# Bỏ qua file khóa tạm sinh ra khi đang mở Excel
+~$*.xlsx
+*.tmp
+.env.local
+.vscode/*
+!.vscode/extensions.json

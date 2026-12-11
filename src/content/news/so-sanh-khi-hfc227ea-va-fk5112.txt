@@ -1,0 +1,22 @@
+# So Sánh Hệ Thống Chữa Cháy Khí Sạch HFC-227ea Và FK-5-1-12
+
+Khi đầu tư hệ thống chữa cháy cho phòng máy chủ (Server Room), trung tâm dữ liệu (IDC) hoặc phòng thiết bị điện tử chính xác, chủ đầu tư thường phân vân giữa hai công nghệ phổ biến nhất là khí HFC-227ea và khí FK-5-1-12.
+
+## Điểm Giống Nhau
+
+- Cả hai đều là chất chữa cháy khí sạch, không dẫn điện, không ăn mòn thiết bị và không để lại cặn sau khi phun xả.
+- Thời gian dập tắt đám cháy siêu nhanh dưới 10 giây theo tiêu chuẩn NFPA 2001 và TCVN 7161.
+- Đều an toàn cho con người khi xả ở nồng độ thiết kế tiêu chuẩn.
+
+## Bảng So Sánh Thông Số Kỹ Thuật
+
+[THÔNG SỐ]
+Thời gian tồn tại khí quyển: HFC-227ea: 31 – 42 năm | FK-5-1-12: Chỉ 5 ngày
+Chỉ số nóng lên toàn cầu (GWP): HFC-227ea: 3.220 | FK-5-1-12: 1 (Cực thân thiện môi trường)
+Biên độ an toàn cho người: HFC-227ea: Tốt (20–30%) | FK-5-1-12: Rất cao (80–100%)
+Chi phí đầu tư ban đầu: HFC-227ea: Tối ưu hơn 15–25% | FK-5-1-12: Cao hơn nhưng bền vững lâu dài
+
+## Nên Lựa Chọn Loại Nào?
+
+- Chọn HFC-227ea nếu bạn ưu tiên tối ưu ngân sách đầu tư ban đầu cho phòng Server vừa và nhỏ, phòng điện hạ thế, kho lưu trữ.
+- Chọn FK-5-1-12 nếu công trình hướng tới chứng chỉ xanh LEED, trung tâm dữ liệu lớn Tier III/IV hoặc có người thường xuyên làm việc bên trong khu vực bảo vệ.

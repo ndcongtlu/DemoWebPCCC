@@ -1,0 +1,16 @@
+# Giải Pháp Báo Cháy Không Dây Kết Nối Điện Thoại Thông Minh
+
+Giải pháp lý tưởng cho nhà ở kết hợp kinh doanh, chung cư mini, nhà trọ, biệt thự, cửa hàng, nhà hàng và các văn phòng đang vận hành cần nâng cấp an toàn cháy nổ nhanh chóng mà không phải đục tường hay đi dây phức tạp.
+
+## Ưu Điểm Vượt Trội
+
+- Lắp đặt siêu tốc chỉ trong 2 – 4 giờ, giữ nguyên 100% thẩm mỹ nội thất công trình.
+- Kết nối không dây công nghệ sóng RF/LoRa xuyên tường ổn định lên đến hàng trăm mét.
+- Khi có khói hoặc nhiệt độ tăng đột ngột, toàn bộ cảm biến đồng loạt hú còi báo động tại chỗ (≥ 85dB) đồng thời trung tâm tự động gọi điện, gửi tin nhắn SMS và thông báo qua App tới tối đa 10 số điện thoại quản lý.
+- Tích hợp sẵn pin dự phòng hoạt động bền bỉ ngay cả khi mất điện lưới.
+
+[THÔNG SỐ]
+Thương hiệu tiêu biểu: Hệ sinh thái IoT 4G đạt chuẩn kiểm định C07, thiết bị đạt chuẩn kiểm định C07
+Kênh truyền cảnh báo: SIM 4G + Wifi + Mạng LAN dự phòng
+Số lượng cảm biến: Hỗ trợ từ 10 đến 250 đầu báo khói, nhiệt, nút nhấn khẩn
+Tuổi thọ pin đầu báo: 3 – 5 năm (tự cảnh báo pin yếu trên ứng dụng)

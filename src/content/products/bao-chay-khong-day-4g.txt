@@ -1,0 +1,20 @@
+# Bộ Trung Tâm Báo Cháy Không Dây Thông Minh 4G AP-WCP4G
+
+Giải pháp báo cháy thông minh thế hệ mới được nghiên cứu và sản xuất đáp ứng tiêu chuẩn Việt Nam, cho phép kết nối hoàn toàn không dây giữa tủ trung tâm và các đầu báo khói, đầu báo nhiệt, nút nhấn khẩn cấp, chuông còi báo cháy.
+
+## Tính Năng Nổi Bật
+
+- Cảnh báo đa kênh tức thì: Khi phát hiện dấu hiệu cháy, thiết bị đồng loạt phát còi tại chỗ đồng thời gọi điện thoại trực tiếp, gửi SMS và thông báo đẩy qua ứng dụng di động trên iOS/Android.
+- Không cần đi dây tín hiệu: Tiết kiệm tới 70% thời gian thi công, không ảnh hưởng kiến trúc tường trần hiện hữu.
+- Tự giám sát trạng thái 24/7: Cảnh báo tự động khi đầu báo yếu pin, mất kết nối hoặc bị tháo gỡ trái phép.
+- Tích hợp tính năng truyền tin báo sự cố trực tiếp tới Trung tâm chỉ huy Cảnh sát PCCC 114.
+
+[THÔNG SỐ]
+Mã sản phẩm: AP-WCP-4G
+Thương hiệu: Hệ sinh thái IoT 4G đạt chuẩn kiểm định C07
+Nguồn điện: 220VAC + Pin dự phòng lên tới 24 giờ
+Kết nối không dây: Sóng RF công suất cao, khoảng cách xuyên tầng 100–300m
+Kênh truyền tin: SIM 4G LTE + Wi-Fi + Ethernet
+Số lượng thiết bị quản lý: Tối đa 250 cảm biến không dây
+Chứng nhận: Tem kiểm định Cục Cảnh sát PCCC & CNCH (C07)
+Bảo hành: 24 tháng chính hãng

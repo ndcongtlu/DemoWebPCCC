@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 56" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D2E"/>
+      <stop offset="100%" stop-color="#990C19"/>
+    </linearGradient>
+    <linearGradient id="flameGrad" x1="24" y1="12" x2="24" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="55%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 3L44 10.5V26.2C44 38.4 35.4 47.9 24 52C12.6 47.9 4 38.4 4 26.2V10.5L24 3Z" fill="url(#shieldGrad)"/>
+  <path d="M24 6.8L40.5 13V26.2C40.5 36.2 33.4 44.2 24 47.8C14.6 44.2 7.5 36.2 7.5 26.2V13L24 6.8Z" stroke="rgba(255,255,255,0.35)" stroke-width="1.4"/>
+  <path d="M24.6 13.5C24.6 13.5 32.5 20.5 32.5 28C32.5 33 28.7 37 24 37C19.3 37 15.5 33 15.5 28C15.5 24.4 17.5 21.1 19.8 18.8C19.6 21 20.6 22.8 22.1 23.6C21.7 20.3 22.8 16.4 24.6 13.5Z" fill="url(#flameGrad)"/>
+  <path d="M24.2 25.5C24.2 25.5 27.6 28.4 27.6 31.3C27.6 33.4 26 35 24 35C22 35 20.4 33.4 20.4 31.3C20.4 29.4 22.2 27.2 24.2 25.5Z" fill="#B91C1C"/>
+  <text x="56" y="29" font-family="'Plus Jakarta Sans', 'Be Vietnam Pro', sans-serif" font-weight="800" font-size="21" letter-spacing="0.4" fill="#0F1E36">AN PHÁT <tspan fill="#C8102E">PCCC</tspan></text>
+  <text x="56" y="45" font-family="'Be Vietnam Pro', sans-serif" font-weight="600" font-size="9.5" letter-spacing="1.1" fill="#475569">GIẢI PHÁP AN TOÀN CHÁY TOÀN DIỆN</text>
+</svg>

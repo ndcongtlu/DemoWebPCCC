@@ -1,0 +1,18 @@
+# Hệ Thống Chữa Cháy Khí Sạch Tự Động HFC-227ea
+
+Hệ thống chữa cháy khí sạch HFC-227ea là giải pháp tối ưu để bảo vệ những khu vực chứa tài sản giá trị cao, không thể dùng nước hoặc bọt chữa cháy như phòng máy chủ (Server Room), phòng trung tâm dữ liệu (IDC), phòng điện trung thế, kho lưu trữ hồ sơ và viện bảo tàng.
+
+## Đặc Tính Nổi Bật
+
+- Dập tắt đám cháy cực nhanh chỉ trong vòng ≤ 10 giây kể từ khi xả khí thông qua cơ chế hấp thụ nhiệt và ngắt chuỗi phản ứng cháy.
+- Không dẫn điện, không ăn mòn kim loại, không để lại cặn bẩn sau khi xả — thiết bị điện tử có thể vận hành lại ngay.
+- An toàn cho con người ở nồng độ thiết kế tiêu chuẩn (7% – 9%).
+- Thiết kế gọn nhẹ, không chiếm nhiều diện tích lắp đặt bình chứa.
+
+[THÔNG SỐ]
+Chất chữa cháy: HFC-227ea tinh khiết ≥ 99.6%
+Áp suất nạp làm việc: 25 bar hoặc 42 bar (tại 21°C)
+Dung tích bình phổ biến: 40L, 67.5L, 80L, 120L, 140L, 180L
+Thời gian xả khí tiêu chuẩn: ≤ 10 giây (theo NFPA 2001 & TCVN 7161)
+Chứng nhận quốc tế: UL Listed / FM Approved
+Kiểm định Việt Nam: Đầy đủ CO, CQ, kiểm định bình áp lực & PCCC

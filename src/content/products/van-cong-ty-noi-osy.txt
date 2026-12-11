@@ -1,0 +1,17 @@
+# Van Cổng Ty Nổi Kèm Công Tắc Giám Sát (OS&Y)
+
+Van cổng ty nổi gang cầu chuẩn OS&Y là dòng van chuyên dụng lắp đặt trong phòng bơm chữa cháy và các trục ống đứng cấp nước PCCC. Cơ chế ty nổi giúp người vận hành dễ dàng quan sát trạng thái đóng/mở bằng mắt thường, đồng thời tích hợp công tắc giám sát gửi tín hiệu trực tiếp về tủ trung tâm báo cháy.
+
+## Ưu Điểm Nổi Bật
+
+- Thân van đúc bằng gang cầu FCD450 chịu áp lực cao, phủ sơn Epoxy màu đỏ chống ăn mòn trong và ngoài dày ≥ 250µm.
+- Lá van bọc cao su EPDM cao cấp đảm bảo độ kín khít tuyệt đối, không kẹt cặn.
+- Có sẵn đầy đủ kích cỡ từ DN50 đến DN300, tiêu chuẩn mặt bích JIS10K / PN16 / ANSI.
+
+[THÔNG SỐ]
+Mã sản phẩm: AP-OSY150 (DN50 – DN300)
+Thương hiệu: Tiêu chuẩn công nghiệp PN16 (đầy đủ CO/CQ)
+Áp suất làm việc: PN16 (16 bar) — Thử áp 24 bar
+Vật liệu thân: Gang cầu FCD450 sơn Epoxy đỏ
+Công tắc giám sát: Tích hợp sẵn công tắc gửi tín hiệu về tủ báo cháy
+Chứng nhận: CO, CQ, Tem kiểm định PCCC

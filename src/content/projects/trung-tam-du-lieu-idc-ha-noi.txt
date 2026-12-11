@@ -1,0 +1,16 @@
+# Hệ Thống Chữa Cháy Khí Sạch FK-5-1-12 Trung Tâm Dữ Liệu IDC Hòa Lạc
+
+Trung tâm dữ liệu chuẩn quốc tế Tier III yêu cầu hệ thống phát hiện khói siêu sớm và dập cháy bằng khí sạch không gây hư hại máy chủ, đồng thời đảm bảo độ kín phòng và an toàn tuyệt đối cho kỹ sư vận hành.
+
+## Giải Pháp Triển Khai
+
+- Lắp đặt hệ thống phát hiện khói sớm dạng hút khí (ASD) độ nhạy cao giúp cảnh báo ngay từ giai đoạn chập dây âm ỉ trước khi bùng lửa.
+- Thi công 18 cụm bình khí sạch FK-5-1-12 nhập khẩu chuẩn UL/FM kèm hệ thống van giảm áp phòng tự động.
+- Thực hiện kiểm tra độ kín phòng (Door Fan Test) đạt thời gian duy trì nồng độ khí > 15 phút theo NFPA 2001.
+
+[THÔNG SỐ]
+Chủ đầu tư: Trung tâm Hạ tầng Số Miền Bắc
+Địa điểm: Khu Công nghệ cao Hòa Lạc, Hà Nội
+Tiêu chuẩn công trình: Trung tâm dữ liệu Uptime Tier III
+Công nghệ áp dụng: hút khí ASD + Khí sạch FK-5-1-12
+Kiểm định: Door Fan Test đạt chuẩn quốc tế & Nghiệm thu C07

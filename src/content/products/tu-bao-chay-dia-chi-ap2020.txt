@@ -1,0 +1,18 @@
+# Tủ Trung Tâm Báo Cháy Địa Chỉ Địa Chỉ Thông Minh AP-2020
+
+Địa Chỉ Thông Minh AP-2020 là dòng tủ trung tâm báo cháy địa chỉ cao cấp tiêu chuẩn châu Âu (EN54), được tin dùng tại các cao ốc hạng A, bệnh viện, sân bay, khách sạn 5 sao và nhà máy công nghệ cao.
+
+## Ưu Điểm Kỹ Thuật
+
+- Công nghệ phát hiện cháy đa tiêu chí ASAtechnology giúp loại bỏ gần như tuyệt đối tình trạng báo cháy giả do bụi, hơi nước hoặc khói hàn.
+- Cấu trúc mạch vòng (Loop) FDnet tự động cô lập sự cố ngắn mạch/đứt dây mà không làm gián đoạn các thiết bị còn lại.
+- Giao diện màn hình LCD trực quan, hỗ trợ hiển thị tiếng Việt, dễ dàng định vị chính xác từng phòng, từng đầu báo đang xảy ra sự cố.
+
+[THÔNG SỐ]
+Mã sản phẩm: Tiêu chuẩn Châu Âu-FC2020
+Thương hiệu: Tiêu chuẩn Châu Âu (Đức / Thụy Sĩ)
+Dung lượng quản lý: 252 địa chỉ (mở rộng mạng tối đa 32 tủ)
+Tiêu chuẩn chất lượng: EN54-2, EN54-4, UL864, VdS
+Nguồn cấp: 230VAC — Dự phòng 2 ắc quy 12V/12Ah
+Kiểm định Việt Nam: Đầy đủ CO, CQ và tem kiểm định C07
+Bảo hành: 24 tháng chính hãng

@@ -1,0 +1,87 @@
+================================================================================
+HƯỚNG DẪN CẤU HÌNH NỘI DUNG BẰNG FILE EXCEL (.XLSX), ẢNH VÀ .TXT (KHÔNG CẦN BE)
+================================================================================
+
+Toàn bộ dữ liệu hiển thị của website được đọc trực tiếp theo TÊN CỘT từ 6 file
+Excel (.xlsx) đặt trong thư mục `public/data/`, kết hợp hình ảnh tại
+`public/images/` và nội dung bài viết chi tiết (.txt) tại `src/content/`.
+
+ĐIỂM MẠNH:
+- Mở trực tiếp bằng Microsoft Excel / Google Sheets / LibreOffice để thêm dòng,
+  sửa chữ, đổi giá, đổi ảnh rồi lưu lại — F5 trình duyệt là cập nhật ngay
+  (kể cả sau khi đã build ra thư mục `dist/`, sửa trực tiếp `dist/data/*.xlsx`
+  vẫn hoạt động!).
+- Không cần đụng tới code React, không cần Backend hay Cơ sở dữ liệu.
+
+--------------------------------------------------------------------------------
+1. DANH SÁCH 6 FILE EXCEL & CÁC CỘT CẤU HÌNH (thư mục: public/data/)
+--------------------------------------------------------------------------------
+
+(1) public/data/cau-hinh-chung.xlsx
+    - Sheet `ThongTin`:
+      Cột: ma_cau_hinh | gia_tri | mo_ta
+      (Đổi tên công ty, slogan, logo, hotline, email, zalo, màu sắc HEX, bản quyền...)
+    - Sheet `ChiNhanh`:
+      Cột: ten_chi_nhanh | dia_chi | dien_thoai | email
+    - Sheet `Menu`:
+      Cột: nhan_menu | duong_dan | loai_dropdown (services / categories / để trống)
+    - Sheet `LienKetFooter`:
+      Cột: nhom (nhanh / chinh_sach) | nhan | duong_dan
+
+(2) public/data/trang-chu.xlsx
+    - Sheet `BannerSlide`:
+      Cột: id | nhan_nho | tieu_de | mo_ta | hinh_anh | nut_chinh_text | nut_chinh_link | nut_phu_text | nut_phu_link | diem_noi_bat
+      (Lưu ý: cột `diem_noi_bat` ngăn cách nhiều ý bằng dấu `|`)
+    - Sheet `CamKet`:        icon | tieu_de | mo_ta
+    - Sheet `ThongKe`:       gia_tri | nhan | chi_tiet
+    - Sheet `GioiThieuNgan`: ma_muc | gia_tri
+    - Sheet `QuyTrinh`:      buoc | tieu_de | mo_ta
+    - Sheet `LyDoChon`:      icon | tieu_de | mo_ta
+    - Sheet `DoiTac`:        ten_hang | xuat_xu | chuyen_mon
+    - Sheet `KhuVucCTA`:     nhan_nho | tieu_de | mo_ta
+
+(3) public/data/dich-vu.xlsx
+    - Sheet `DichVu`:
+      Cột: slug | tieu_de | tieu_de_ngan | icon | hinh_anh | nhan_tag | tom_tat | diem_noi_bat | file_txt
+
+(4) public/data/san-pham.xlsx
+    - Sheet `DanhMuc`:
+      Cột: id | ten_danh_muc | ten_ngan | mo_ta | hinh_anh
+    - Sheet `SanPham`:
+      Cột: slug | ma_sp | ten_sp | danh_muc_id | thuong_hieu | xuat_xu | gia | nhan_badge | noi_bat | kiem_dinh_c07 | hinh_anh | mo_ta_ngan | file_txt
+      (Cột `noi_bat` và `kiem_dinh_c07` điền: Có hoặc Không)
+
+(5) public/data/du-an.xlsx
+    - Sheet `DuAn`:
+      Cột: slug | tieu_de | linh_vuc | dia_diem | nam | quy_mo | chu_dau_tu | pham_vi_cong_viec | hinh_anh | noi_bat | file_txt
+
+(6) public/data/tin-tuc.xlsx
+    - Sheet `TinTuc`:
+      Cột: slug | tieu_de | chuyen_muc | ngay_dang | tac_gia | thoi_gian_doc | hinh_anh | tom_tat | file_txt
+
+--------------------------------------------------------------------------------
+2. QUY ƯỚC LƯU Ý KHI SỬA EXCEL
+--------------------------------------------------------------------------------
+- KHÔNG đổi tên dòng tiêu đề (dòng 1) và tên Sheet vì hệ thống đọc dữ liệu theo
+  đúng tên cột đó.
+- Có thể tự do thêm dòng mới ở bên dưới hoặc xóa/sửa các dòng dữ liệu có sẵn.
+- Các ô có nhiều gạch đầu dòng (`diem_noi_bat`) dùng dấu `|` để ngăn cách từng ý.
+- Các ô Có/Không (`noi_bat`, `kiem_dinh_c07`) hỗ trợ: Có, TRUE, 1, x.
+
+--------------------------------------------------------------------------------
+3. ĐỔI HÌNH ẢNH & FILE BÀI VIẾT .TXT
+--------------------------------------------------------------------------------
+- Ảnh đặt trong `public/images/`, trong Excel cột `hinh_anh` điền `/images/ten-anh.jpg`.
+- File bài viết & thông số chi tiết `.txt` đặt trong `src/content/` và điền tên file
+  tương ứng ở cột `file_txt` (VD: `products/he-thong-khi-hfc227ea.txt`).
+  Quy ước trong file `.txt`:
+    `# ` tiêu đề lớn | `## ` tiêu đề mục | `- ` gạch đầu dòng | `> ` ghi chú nổi bật
+    `[THÔNG SỐ]` + các dòng `Tên: Giá trị` -> tự hiển thị thành bảng thông số!
+
+--------------------------------------------------------------------------------
+4. CHẠY THỬ & BUILD
+--------------------------------------------------------------------------------
+  npm install
+  npm run dev     (Xem web trực tiếp tại http://127.0.0.1:5173)
+  npm run build   (Đóng gói ra thư mục dist/ kèm sẵn dist/data/*.xlsx)
+================================================================================
