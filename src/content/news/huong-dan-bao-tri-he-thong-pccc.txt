@@ -15,4 +15,4 @@ Theo quy định tại TCVN 3890:2023, mọi hệ thống PCCC sau khi đưa và
 - Khởi động chạy thử máy bơm điện, bơm Diesel và bơm bù áp ở cả chế độ bằng tay (Manual) và tự động (Auto) bằng cách xả van thử áp.
 - Xả cặn cuối tuyến ống Sprinkler, tra dầu mỡ trục van cổng và kiểm tra tín hiệu liên động quạt hút khói, thang máy.
 
-> An Phát PCCC cung cấp gói bảo trì trọn gói định kỳ kèm biên bản kiểm tra 32 hạng mục hợp lệ cho mọi đợt thanh tra PCCC.
+> Công Ty ABC cung cấp gói bảo trì trọn gói định kỳ kèm biên bản kiểm tra 32 hạng mục hợp lệ cho mọi đợt thanh tra PCCC.

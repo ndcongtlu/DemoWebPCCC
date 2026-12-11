@@ -14,4 +14,4 @@ Hệ số lưu lượng: K = 5.6 (80)
 Kích thước ren kết nối: DN15 (1/2 inch NPT/BSPT)
 Nhiệt độ kích hoạt: 68°C (màu đỏ) — tùy chọn 79°C, 93°C
 Áp suất làm việc tối đa: 175 PSI (12.1 bar)
-Chứng nhận: UL / FM / Tem kiểm định An Phát PCCC
+Chứng nhận: UL / FM / Tem kiểm định Công Ty ABC

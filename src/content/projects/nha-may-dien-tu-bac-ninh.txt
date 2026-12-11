@@ -2,7 +2,7 @@
 
 Dự án tổ hợp nhà máy sản xuất linh kiện điện tử công nghệ cao diện tích 42.000 m² tại Khu công nghiệp Yên Phong, Bắc Ninh đòi hỏi tiêu chuẩn an toàn cháy nổ cực kỳ khắt khe theo cả quy chuẩn Việt Nam (QCVN 06) và tiêu chuẩn bảo hiểm quốc tế FM Global.
 
-## Phạm Vi Triển Khai Của An Phát PCCC
+## Phạm Vi Triển Khai Của Công Ty ABC
 
 - Tư vấn thiết kế, tính toán thủy lực và hoàn thiện Giấy chứng nhận thẩm duyệt thiết kế PCCC trong vòng 20 ngày.
 - Cung cấp và lắp đặt hệ thống báo cháy địa chỉ địa chỉ thông minh chuẩn EN54 với hơn 1.450 đầu báo khói quang, đầu báo tia chiếu Beam và mô-đun giám sát.

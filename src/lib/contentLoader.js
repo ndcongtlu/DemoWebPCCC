@@ -198,8 +198,8 @@ function parseSiteWorkbook(wb) {
 
   return {
     company: {
-      shortName: info.ten_viet_tat || 'AN PHÁT PCCC',
-      fullName: info.ten_day_du || 'CÔNG TY CỔ PHẦN GIẢI PHÁP PCCC AN PHÁT',
+      shortName: info.ten_viet_tat || 'Công Ty ABC',
+      fullName: info.ten_day_du || 'Công Ty ABC',
       tagline: info.slogan || '',
       logo: resolveAsset(info.logo || '/images/logo-pccc.svg'),
       taxCode: info.ma_so_thue || '',
@@ -219,6 +219,7 @@ function parseSiteWorkbook(wb) {
       email: info.email || '',
       website: info.website || '',
       workingHours: info.gio_lam_viec || '',
+      zaloPhone: info.zalo_so || info.zalo_url?.replace(/\D/g, '') || info.hotline || '',
       zaloUrl: info.zalo_url || '',
       facebookUrl: info.facebook_url || '',
       youtubeUrl: info.youtube_url || '',

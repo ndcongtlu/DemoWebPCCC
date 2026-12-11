@@ -1,6 +1,6 @@
 # Cụm Máy Bơm Chữa Cháy Điện – Diesel – Bù Áp công nghiệp
 
-Trạm bơm chữa cháy là "trái tim" của toàn bộ hệ thống chữa cháy bằng nước (Sprinkler & vách tường). Cụm bơm đồng bộ do An Phát PCCC cung cấp và lắp ráp đảm bảo lưu lượng, cột áp chuẩn xác theo thiết kế thẩm duyệt và khả năng khởi động tự động ngay khi áp suất đường ống giảm.
+Trạm bơm chữa cháy là "trái tim" của toàn bộ hệ thống chữa cháy bằng nước (Sprinkler & vách tường). Cụm bơm đồng bộ do Công Ty ABC cung cấp và lắp ráp đảm bảo lưu lượng, cột áp chuẩn xác theo thiết kế thẩm duyệt và khả năng khởi động tự động ngay khi áp suất đường ống giảm.
 
 ## Cấu Hình Tiêu Chuẩn Một Trạm Bơm
 

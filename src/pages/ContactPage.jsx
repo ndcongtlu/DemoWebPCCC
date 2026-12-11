@@ -90,9 +90,14 @@ export default function ContactPage() {
                   <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
                     <Phone size={18} color="var(--brand-navy)" />
                     <div>
-                      <strong>Hotline Kỹ thuật & Bảo trì: </strong>
-                      <a href={`tel:${site.contact.technicalHotline.replace(/\D/g, '')}`}>
-                        {site.contact.technicalHotline}
+                      <strong>Zalo tư vấn: </strong>
+                      <a
+                        href={site.contact.zaloUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        style={{ color: '#0068FF', fontWeight: 700 }}
+                      >
+                        {site.contact.zaloPhone || site.contact.hotline}
                       </a>
                     </div>
                   </div>
@@ -273,7 +278,7 @@ export default function ContactPage() {
                       rel="noreferrer"
                       className="btn btn-outline btn-sm"
                     >
-                      Mở Zalo ({site.contact.hotline})
+                      Mở Zalo ({site.contact.zaloPhone || site.contact.hotline})
                     </a>
                   </div>
                 </div>

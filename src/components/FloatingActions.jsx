@@ -22,7 +22,7 @@ export default function FloatingActions() {
         className="float-btn float-zalo"
       >
         <MessageCircle size={18} />
-        <span>Chat Zalo</span>
+        <span>Zalo {site.contact.zaloPhone || ''}</span>
       </a>
       <a href={`tel:${site.contact.hotlineRaw}`} className="float-btn float-hotline">
         <Phone size={18} />
