@@ -101,7 +101,6 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <span>{site.footer.copyright}</span>
-          <span>Cấu hình 100% từ file trong source (Excel .xlsx / TXT / Images)</span>
         </div>
       </div>
     </footer>

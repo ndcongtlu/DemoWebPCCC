@@ -80,7 +80,7 @@ function AppShell() {
           }}
         />
         <div style={{ fontWeight: 600, fontSize: '0.96rem' }}>
-          Đang đọc dữ liệu cấu hình từ các file Excel...
+          Đang tải dữ liệu...
         </div>
         <style>{`@keyframes spin { to { transform: rotate(360deg); } }`}</style>
       </div>

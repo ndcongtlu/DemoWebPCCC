@@ -149,7 +149,7 @@ export default function ContactPage() {
                 Gửi Yêu Cầu Tư Vấn / Báo Giá Dự Án
               </h2>
               <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginTop: 0, marginBottom: 22 }}>
-                Điền thông tin công trình bên dưới — website hoạt động không cần backend, phiếu yêu cầu sẽ được tổng hợp để bạn gửi ngay qua Email hoặc Zalo.
+                Điền thông tin công trình bên dưới — phiếu yêu cầu sẽ được tổng hợp để bạn gửi nhanh qua Email hoặc Zalo cho đội ngũ kỹ sư tư vấn.
               </p>
 
               <form onSubmit={handleSubmit}>
